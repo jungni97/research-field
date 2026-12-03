@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-02T16:07:52.845185Z",
+  "generated_at": "2026-12-03T20:37:23.711258Z",
   "window_days": 1095,
   "fields": [
     {
       "key": "preventive",
       "label": "예방의학",
-      "paper_count": 451,
+      "paper_count": 443,
       "journals": [
         {
           "journal": "Vital and health statistics. Series 2, Data evaluation and methods research",
@@ -737,7 +737,7 @@
           "impact_factor": 1.5,
           "index_type": "미상",
           "quartile": "미상",
-          "paper_count": 74,
+          "paper_count": 83,
           "top_paper": {
             "pmid": "39949340",
             "title": "Analysis of factors influencing HPV vaccination intention among Chinese college students: structural equation modeling based on health belief theory.",
@@ -1544,7 +1544,7 @@
           "impact_factor": 1.5,
           "index_type": "미상",
           "quartile": "미상",
-          "paper_count": 6,
+          "paper_count": 4,
           "top_paper": {
             "pmid": "40225928",
             "title": "Specifications of the ACMG/AMP Variant Curation Guidelines for Hereditary Hemorrhagic Telangiectasia Genes-ENG and ACVRL1.",
@@ -1684,62 +1684,6 @@
               "field": "preventive",
               "field_label": "예방의학",
               "abstract": "Recent advancements in the next-generation sequencing have illuminated the occurrence of multiple genetic diagnoses (MGD). While exome sequencing has provided insights, genome sequencing (GS), the most comprehensive diagnostic tool, remains underexplored for studying MGD prevalence. We retrospectively analyzed 1487 pediatric cases from our laboratory, employing GS to investigate the incidence of single definitive genetic diagnosis (SDD) and MGD in children suspected of having a genetic disease. Of these patients, 273 received at least one definitive diagnosis, including 245 with SDD (16.5%) and 28 with MGD (1.9%). Diagnostic yield was consistent across genders and unaffected by previous testing in SDD cases. Notably, prior testing significantly increased the diagnostic yield in MGD cases to 2.7% overall and 14.4% among diagnosed cases, compared to 1.1% for those with GS as a first-tier test. Age was a significant factor in diagnostic outcome for both SDD and MGD cases with neonates showing the highest diagnostic yield of 24.5% in SDD and a notably higher yield in MGD at 4.9%, representing 16.7% of the diagnosed cases. Of the 28 MGD cases, 17 exhibited distinct phenotypes, 9 had overlapping features, and 2 presented a mix, underscoring the genetic and phenotypic heterogeneity within this group. This study is the first to exclusively use GS to assess MGD prevalence. Our findings highlight the complexity of rare diseases and emphasize the importance of comprehensive, genome-level diagnostics. Clinicians must ensure that diagnoses fully account for the observed phenotypes to inform optimal therapeutic strategies and management.",
-              "title_ko": ""
-            },
-            {
-              "pmid": "43065966",
-              "title": "TSC1 and TSC2 mRNA Processing Alterations in Tuberous Sclerosis Complex Patients With Negative or Inconclusive Genetic Testing Results.",
-              "journal": "Human mutation",
-              "impact_factor": 1.5,
-              "index_type": "미상",
-              "quartile": "미상",
-              "pubdate": "2026-11-20",
-              "authors": [
-                "Garcia ABM",
-                "Fischer TDS",
-                "Pinho MCF"
-              ],
-              "citation_count": 0,
-              "rcr": null,
-              "volume": "2026",
-              "issue": "",
-              "url": "https://pubmed.ncbi.nlm.nih.gov/43065966/",
-              "altmetric_score": 0,
-              "altmetric_news": 0,
-              "altmetric_social": 0,
-              "is_current_issue": false,
-              "hot_score": 0.0,
-              "field": "preventive",
-              "field_label": "예방의학",
-              "abstract": "Tuberous sclerosis complex (TSC) is an autosomal dominant disorder caused by the presence of pathogenic germline variants in TSC1 or TSC2 genes. However, most TSC1 and TSC2 genetic testing strategies arelimited and about 20% of patients have inconclusive or negative results. In this study, we standardized a technique based on RT-PCR followed by Sanger sequencing, as a screening strategy aimed at complementing routine germline genetic testing. Whole transcriptome sequencing was performed for further investigation. Patients with clinical suspicion of TSC and TSC1 and TSC2 inconclusive (n = 3) or negative (n = 1) genetic testing results were recruited. RT-PCR identified a nine base-pair intronic inclusion in the TSC1 of an individual with a previously identified variant of uncertain significance (VUS), c.664-10A>G. Additionally, whole transcriptome sequencing revealed two aberrant TSC2 transcripts in a patient harboring the VUS c.976-3C>G. No aberrant mRNA alterations were detected in the remaining two patients. The present study was successful in identifying errors in mRNA processing in two TSC patients with previously inconclusive DNA genetic testing results, and our findings allowed reclassification of two VUS as pathogenic. Investigating the causality of intronic VUS is an effective strategy to complement coding region genetic testing in inconclusive and negative cases.",
-              "title_ko": ""
-            },
-            {
-              "pmid": "43065841",
-              "title": "Improving Hereditary Cancer Risk Assessment: Systematic Reanalysis Supports Multigene Cancer Predisposition Panel Over Single Cancer Panel.",
-              "journal": "Human mutation",
-              "impact_factor": 1.5,
-              "index_type": "미상",
-              "quartile": "미상",
-              "pubdate": "2026-11-19",
-              "authors": [
-                "Pan Y",
-                "Danley P",
-                "Powell E"
-              ],
-              "citation_count": 0,
-              "rcr": null,
-              "volume": "2026",
-              "issue": "",
-              "url": "https://pubmed.ncbi.nlm.nih.gov/43065841/",
-              "altmetric_score": 0,
-              "altmetric_news": 0,
-              "altmetric_social": 0,
-              "is_current_issue": false,
-              "hot_score": 0.0,
-              "field": "preventive",
-              "field_label": "예방의학",
-              "abstract": "Next-generation sequencing (NGS) enables the simultaneous sequencing of a considerable number of hereditary cancer predisposition genes efficiently. This study evaluated the clinical utility of multiple-cancer predisposition panel (MCP) testing versus single/specific-cancer panel (SCP) testing for hereditary cancers in our laboratory between 2020-2025. Testing indications included hereditary breast, ovarian, endometrial, gastrointestinal, pancreatic, prostate, melanoma cancers, and Lynch syndrome. A total of 2850 cases, which were initially ordered for SCP testing and later were reanalyzed for a larger SCP or a MCP, were included in this analysis. The reanalysis was requested by providers mostly because of insurance authorization only allowing a SCP and/or patient personal and family history including multiple cancers. The overall diagnostic yield for the initial SCP is 6% (176/2850). All the positive findings identified by the initial testing were detected by reanalysis, and the overall diagnostic yield for the reanalysis is 10% (285/2850), including 12 cases with multiple molecular diagnoses. The diagnostic rate varies depending on the cancer type and panel tested. In general, the MCP with more genes had higher yields. A total of 194 unique pathogenic or likely pathogenic (P/LP) single-nucleotide variants and 20 copy number variants were reported. The most frequently identified genes causing diseases in this cohort include CHEK2, BRCA2, BRCA1, ATM, MUTYH, PALB2, BRIP1, and MSH6, which are all identifiable by the MCPs while may be missing from the initial selected SCPs. Our findings demonstrate that MCP outperforms SCP and supports professional society guidelines recommending medically actionable, high-prevalence gene testing in germline cancer evaluation. We therefore propose MCP as a first-tier test for hereditary cancer, as it improves diagnostic yield and enables faster, more comprehensive molecular assessment for patient risk management.",
               "title_ko": ""
             }
           ]
@@ -2706,7 +2650,7 @@
           "impact_factor": 1.5,
           "index_type": "미상",
           "quartile": "미상",
-          "paper_count": 13,
+          "paper_count": 14,
           "top_paper": {
             "pmid": "39981298",
             "title": "Staphylococcus aureus-specific TIGIT(+) Treg are present in the blood of healthy subjects - a hurdle for vaccination?",
@@ -3735,6 +3679,71 @@
           ]
         },
         {
+          "journal": "Behavior therapy",
+          "impact_factor": 1.5,
+          "index_type": "미상",
+          "quartile": "미상",
+          "paper_count": 1,
+          "top_paper": {
+            "pmid": "42097786",
+            "title": "Massed Brief Cognitive Behavioral Therapy (mBCBT) for Suicide Prevention: Results of a Pragmatic Clinical Trial.",
+            "journal": "Behavior therapy",
+            "impact_factor": 1.5,
+            "index_type": "미상",
+            "quartile": "미상",
+            "pubdate": "2025-10-24",
+            "authors": [
+              "Bryan CJ",
+              "Bryan AO",
+              "Khazem LR"
+            ],
+            "citation_count": 1,
+            "rcr": null,
+            "volume": "57",
+            "issue": "3",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/42097786/",
+            "altmetric_score": 0,
+            "altmetric_news": 0,
+            "altmetric_social": 0,
+            "is_current_issue": true,
+            "hot_score": 16.6,
+            "field": "preventive",
+            "field_label": "예방의학",
+            "abstract": "Brief cognitive behavioral therapy (BCBT) for suicide prevention has been shown to significantly reduce suicide attempts in multiple clinical settings and populations. Despite its efficacy, some patients will nonetheless engage in suicidal behaviors, typically within months of starting treatment, before they have received all treatment components. Accelerating the pace of BCBT with daily sessions during a compressed timeframe (e.g., 1-3 weeks) could lead to faster reductions in suicide risk. To date, no studies have examined the potential benefits of intensive or \"massed\" suicide prevention therapies. In this nonrandomized observational study, we examined change in multiple clinical outcomes (suicidal cognitions, suicidal ideation, depression, anxiety, and social-occupational functioning) during and after BCBT among treatment-seeking adult patients with recent suicidal ideation and/or suicidal behaviors. Of 55 patients, 30 chose to attend daily sessions of BCBT over 2 weeks (massed BCBT, or mBCBT) and 25 chose to attend weekly sessions (standard BCBT). Patients in both formats reported improvements in suicidal cognitions, suicidal ideation, depression, and social-occupational functioning by treatment end (week 3 in mBCBT and week 10 in standard BCBT). Anxiety symptoms improved more in standard BCBT than mBCBT. Relative to baseline, clinical gains at the end of mBCBT were maintained at the 3-month follow-up (week 15) but were smaller in magnitude than the gains reported 3 months after standard BCBT (week 22). Results suggest clinical outcomes improved in the short term during mBCBT. Additional research is warranted to evaluate change trajectories over longer follow-up periods.",
+            "title_ko": ""
+          },
+          "papers": [
+            {
+              "pmid": "42097786",
+              "title": "Massed Brief Cognitive Behavioral Therapy (mBCBT) for Suicide Prevention: Results of a Pragmatic Clinical Trial.",
+              "journal": "Behavior therapy",
+              "impact_factor": 1.5,
+              "index_type": "미상",
+              "quartile": "미상",
+              "pubdate": "2025-10-24",
+              "authors": [
+                "Bryan CJ",
+                "Bryan AO",
+                "Khazem LR"
+              ],
+              "citation_count": 1,
+              "rcr": null,
+              "volume": "57",
+              "issue": "3",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/42097786/",
+              "altmetric_score": 0,
+              "altmetric_news": 0,
+              "altmetric_social": 0,
+              "is_current_issue": true,
+              "hot_score": 16.6,
+              "field": "preventive",
+              "field_label": "예방의학",
+              "abstract": "Brief cognitive behavioral therapy (BCBT) for suicide prevention has been shown to significantly reduce suicide attempts in multiple clinical settings and populations. Despite its efficacy, some patients will nonetheless engage in suicidal behaviors, typically within months of starting treatment, before they have received all treatment components. Accelerating the pace of BCBT with daily sessions during a compressed timeframe (e.g., 1-3 weeks) could lead to faster reductions in suicide risk. To date, no studies have examined the potential benefits of intensive or \"massed\" suicide prevention therapies. In this nonrandomized observational study, we examined change in multiple clinical outcomes (suicidal cognitions, suicidal ideation, depression, anxiety, and social-occupational functioning) during and after BCBT among treatment-seeking adult patients with recent suicidal ideation and/or suicidal behaviors. Of 55 patients, 30 chose to attend daily sessions of BCBT over 2 weeks (massed BCBT, or mBCBT) and 25 chose to attend weekly sessions (standard BCBT). Patients in both formats reported improvements in suicidal cognitions, suicidal ideation, depression, and social-occupational functioning by treatment end (week 3 in mBCBT and week 10 in standard BCBT). Anxiety symptoms improved more in standard BCBT than mBCBT. Relative to baseline, clinical gains at the end of mBCBT were maintained at the 3-month follow-up (week 15) but were smaller in magnitude than the gains reported 3 months after standard BCBT (week 22). Results suggest clinical outcomes improved in the short term during mBCBT. Additional research is warranted to evaluate change trajectories over longer follow-up periods.",
+              "title_ko": ""
+            }
+          ]
+        },
+        {
           "journal": "JBI evidence implementation",
           "impact_factor": 1.5,
           "index_type": "미상",
@@ -3990,6 +3999,99 @@
               "field": "preventive",
               "field_label": "예방의학",
               "abstract": "INTRODUCTION: Data on the correlation between SARS-CoV-2 neutralizing activity and strain-specific anti-RBD IgG antibody (anti-RBD) titers is limited, particularly in the context of XBB.1.5-adapted vaccination. METHODS: A direct comparison of neutralizing activity, measured as 50 % neutralization (NT50), and anti-RBD titers, measured using an ELISA, was conducted using serum samples collected in Japan before and after XBB.1.5-adapted mRNA vaccination. RESULTS: A total of 108 serum samples from 54 patients were analyzed. A strong correlation between neutralizing activity and anti-RBD titers was observed for the wild-type (WT), XBB.1.5, JN.1, and KP.3 strains (r = 0.94, 0.87, 0.86, and 0.82, respectively). This correlation persisted when stratifying pre- and post-vaccination samples (r = 0.92, 0.83, 0.85, and 0.82, respectively, for pre-vaccination samples and r = 0.96, 0.85, 0.82, and 0.75, respectively, for post-vaccination samples). Both NT50 and anti-RBD titers significantly increased against all four tested strains after vaccination (p < 0.001), with the highest fold change observed for the XBB.1.5 variant. Additionally, variant specificity, defined as the ratio of variant to WT values, significantly increased for XBB.1.5, JN.1, and KP.3 after vaccination in NT50 and was also observed in anti-RBD titers. CONCLUSIONS: These findings, demonstrating a strong correlation with neutralizing activity not only against the WT strain but also against the XBB.1.5, JN.1, and KP.3 variants, suggest that strain-specific anti-RBD IgG antibody titers would be useful as an indicator of humoral immunity following XBB.1.5-adapted vaccination.",
+              "title_ko": ""
+            }
+          ]
+        },
+        {
+          "journal": "The Pediatric infectious disease journal",
+          "impact_factor": 1.5,
+          "index_type": "미상",
+          "quartile": "미상",
+          "paper_count": 2,
+          "top_paper": {
+            "pmid": "41803094",
+            "title": "Impact of Maternal Immunization Against Respiratory Syncytial Virus on Hospitalizations Due to Lower Respiratory Tract Infections in Infants: A Multicenter Study in Argentina.",
+            "journal": "The Pediatric infectious disease journal",
+            "impact_factor": 1.5,
+            "index_type": "미상",
+            "quartile": "미상",
+            "pubdate": "2025-12-04",
+            "authors": [
+              "Gentile A",
+              "Juárez MDV",
+              "Lucion MF"
+            ],
+            "citation_count": 1,
+            "rcr": null,
+            "volume": "45",
+            "issue": "4",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/41803094/",
+            "altmetric_score": 0,
+            "altmetric_news": 0,
+            "altmetric_social": 0,
+            "is_current_issue": true,
+            "hot_score": 16.6,
+            "field": "preventive",
+            "field_label": "예방의학",
+            "abstract": "BACKGROUND: Respiratory syncytial virus (RSV) is a leading cause of lower respiratory tract infections (LRTIs) and hospitalizations in infants, particularly during the first months of life. In December 2023, Argentina introduced maternal RSV immunization with the RSV-preF vaccine into its National Immunization Program. The objective of this study was to evaluate the impact of this strategy, implemented in 2024, on the burden of severe respiratory disease among infants under 6 months of age. METHODS: We conducted a controlled before-and-after quasi-experimental study using active surveillance data from 3 sentinel pediatric hospitals in Argentina (2022-2024). Hospitalized LRTI cases in children under 5 years were included and stratified into 3 age groups: <6 months (intervention group), 6-11 months and 12-59 months (age-based controls). RSV and human metapneumovirus were confirmed by molecular methods. Hospitalization rates per 1000 all-cause discharges were calculated. Impact was estimated using rate ratios, incidence rate reduction (IRR) and crude difference-in-differences. RESULTS: A total of 4103 hospitalized LRTI cases were included. Among infants <6 months, all-cause LRTI hospitalization rates declined by 41% (IRR: 40.7%; 95% confidence interval: 29.7-49.9), and RSV-associated hospitalizations decreased by 35% (IRR: 34.9%; 95% confidence interval: 16.9-49.0) between pre- and post-intervention periods. An estimated 258 all-cause LRTI and 102 RSV LRTI-related hospitalizations were prevented in this age group. No significant changes were observed in older age groups or in human metapneumovirus-associated hospitalizations. Crude DiD analysis estimated an attributable impact of 15%-16%, although not statistically significant. CONCLUSIONS: Maternal RSV immunization was associated with a substantial reduction in LRTI and RSV-related hospitalizations among infants under 6 months. These findings support the use of this strategy to reduce severe respiratory illness during the RSV season.",
+            "title_ko": ""
+          },
+          "papers": [
+            {
+              "pmid": "41803094",
+              "title": "Impact of Maternal Immunization Against Respiratory Syncytial Virus on Hospitalizations Due to Lower Respiratory Tract Infections in Infants: A Multicenter Study in Argentina.",
+              "journal": "The Pediatric infectious disease journal",
+              "impact_factor": 1.5,
+              "index_type": "미상",
+              "quartile": "미상",
+              "pubdate": "2025-12-04",
+              "authors": [
+                "Gentile A",
+                "Juárez MDV",
+                "Lucion MF"
+              ],
+              "citation_count": 1,
+              "rcr": null,
+              "volume": "45",
+              "issue": "4",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/41803094/",
+              "altmetric_score": 0,
+              "altmetric_news": 0,
+              "altmetric_social": 0,
+              "is_current_issue": true,
+              "hot_score": 16.6,
+              "field": "preventive",
+              "field_label": "예방의학",
+              "abstract": "BACKGROUND: Respiratory syncytial virus (RSV) is a leading cause of lower respiratory tract infections (LRTIs) and hospitalizations in infants, particularly during the first months of life. In December 2023, Argentina introduced maternal RSV immunization with the RSV-preF vaccine into its National Immunization Program. The objective of this study was to evaluate the impact of this strategy, implemented in 2024, on the burden of severe respiratory disease among infants under 6 months of age. METHODS: We conducted a controlled before-and-after quasi-experimental study using active surveillance data from 3 sentinel pediatric hospitals in Argentina (2022-2024). Hospitalized LRTI cases in children under 5 years were included and stratified into 3 age groups: <6 months (intervention group), 6-11 months and 12-59 months (age-based controls). RSV and human metapneumovirus were confirmed by molecular methods. Hospitalization rates per 1000 all-cause discharges were calculated. Impact was estimated using rate ratios, incidence rate reduction (IRR) and crude difference-in-differences. RESULTS: A total of 4103 hospitalized LRTI cases were included. Among infants <6 months, all-cause LRTI hospitalization rates declined by 41% (IRR: 40.7%; 95% confidence interval: 29.7-49.9), and RSV-associated hospitalizations decreased by 35% (IRR: 34.9%; 95% confidence interval: 16.9-49.0) between pre- and post-intervention periods. An estimated 258 all-cause LRTI and 102 RSV LRTI-related hospitalizations were prevented in this age group. No significant changes were observed in older age groups or in human metapneumovirus-associated hospitalizations. Crude DiD analysis estimated an attributable impact of 15%-16%, although not statistically significant. CONCLUSIONS: Maternal RSV immunization was associated with a substantial reduction in LRTI and RSV-related hospitalizations among infants under 6 months. These findings support the use of this strategy to reduce severe respiratory illness during the RSV season.",
+              "title_ko": ""
+            },
+            {
+              "pmid": "40516573",
+              "title": "Brain Abnormalities, Neurodevelopmental Milestones, and Long-term Follow-up in Newborns With Congenital Cytomegalovirus Identified Through a Neonatal Screening Program.",
+              "journal": "The Pediatric infectious disease journal",
+              "impact_factor": 1.5,
+              "index_type": "미상",
+              "quartile": "미상",
+              "pubdate": "2024-08-27",
+              "authors": [
+                "Vila-Bedmar S",
+                "Martinez de Aragon Calvo A",
+                "Liebana-Rojas C"
+              ],
+              "citation_count": 0,
+              "rcr": 0.0,
+              "volume": "43",
+              "issue": "12",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/40516573/",
+              "altmetric_score": 0,
+              "altmetric_news": 0,
+              "altmetric_social": 0,
+              "is_current_issue": false,
+              "hot_score": 0.0,
+              "field": "preventive",
+              "field_label": "예방의학",
+              "abstract": "OBJECTIVE: To investigate the spectrum and frequency of abnormalities on brain magnetic resonance imaging (MRI) in a cohort of newborns diagnosed with congenital cytomegalovirus (cCMV) through a screening program and evaluate the risk of sensorineural hearing loss, neurodevelopmental disorders, chorioretinitis and epilepsy. METHODS: A prospective screening for cCMV by CMV viral load in saliva in newborns was performed in 2017-2018 in a tertiary center in Madrid. Neonatal brain MRI was performed without sedation in all newborns with cCMV and evaluated by 2 experienced neuroradiologists. The degree of agreement between the 2 radiologists was analyzed using Cohen's Kappa coefficient. All infected children were followed up for 6 years and evaluated every 6 months for neurodevelopment, behavioral issues and sensorineural hearing loss by auditory brainstem response. RESULTS: Of 3190 newborns evaluated, 15 had cCMV (prevalence 0.47%, 95% CI: 0.29-0.77%) and were included in the study. Cranial ultrasound (US) and neonatal brain MRI were performed. Brain abnormalities were found in 4 US and 10 MRI, being white matter abnormalities (WMAs) the most common finding. Two children were diagnosed with psychomotor delay, and the other 2 with attention-deficit hyperactivity disorder, and all of them presented WMA in the neonatal brain MRI. Children with a normal MRI (5/15) developed normally without long-term sequelae in the follow-up. CONCLUSIONS: Children with isolated WMA without other clinical symptoms showed overall good outcomes, although more studies with a larger sample and a control group should be performed. Interobserver agreement about the presence of abnormalities in MRI was good.",
               "title_ko": ""
             }
           ]
@@ -4411,136 +4513,6 @@
               "title_ko": ""
             }
           ]
-        },
-        {
-          "journal": "Communication & medicine",
-          "impact_factor": 1.5,
-          "index_type": "미상",
-          "quartile": "미상",
-          "paper_count": 1,
-          "top_paper": {
-            "pmid": "39916090",
-            "title": "The role of electronic leaflets in improving access to medication-related information.",
-            "journal": "Communication & medicine",
-            "impact_factor": 1.5,
-            "index_type": "미상",
-            "quartile": "미상",
-            "pubdate": "2024-01-16",
-            "authors": [
-              "Blöndal AB",
-              "Magnússon E",
-              "Ravera S"
-            ],
-            "citation_count": 1,
-            "rcr": 0.4596265930792167,
-            "volume": "19",
-            "issue": "1",
-            "url": "https://pubmed.ncbi.nlm.nih.gov/39916090/",
-            "altmetric_score": 0,
-            "altmetric_news": 0,
-            "altmetric_social": 0,
-            "is_current_issue": true,
-            "hot_score": 16.6,
-            "field": "preventive",
-            "field_label": "예방의학",
-            "abstract": "BACKGROUND: Language discrepancies may create barriers to healthcare, compromise the quality of care and worsen health outcomes. This study explored what European countries currently do to ensure that foreign patients receive sufficient information about their medications if they do not understand the country's national language. METHODS: A questionnaire was distributed to the delegates of two Council of Europe committees. The recipients were asked to provide insights on how their country facilitates access to the necessary product information when patients do not understand the national language. RESULTS: Seventeen out of 39 delegates completed the questionnaire. The majority of the respondents indicated that all healthcare professionals experience difficulties in providing guidance and advice to foreign patients. The results also showed that different methods are used nationally to present the necessary information to foreigners. Finally, the observations from this survey suggested that electronic leaflets in the patient's primary language could be a valuable option to improve access to medication-related information. CONCLUSIONS: Healthcare professionals seem to encounter challenges in providing foreign patients with information associated with medication use. Electronic leaflets can be one of the tools for improving communication between these patients and healthcare professionals to ensure that medicines are used safely and effectively.",
-            "title_ko": ""
-          },
-          "papers": [
-            {
-              "pmid": "39916090",
-              "title": "The role of electronic leaflets in improving access to medication-related information.",
-              "journal": "Communication & medicine",
-              "impact_factor": 1.5,
-              "index_type": "미상",
-              "quartile": "미상",
-              "pubdate": "2024-01-16",
-              "authors": [
-                "Blöndal AB",
-                "Magnússon E",
-                "Ravera S"
-              ],
-              "citation_count": 1,
-              "rcr": 0.4596265930792167,
-              "volume": "19",
-              "issue": "1",
-              "url": "https://pubmed.ncbi.nlm.nih.gov/39916090/",
-              "altmetric_score": 0,
-              "altmetric_news": 0,
-              "altmetric_social": 0,
-              "is_current_issue": true,
-              "hot_score": 16.6,
-              "field": "preventive",
-              "field_label": "예방의학",
-              "abstract": "BACKGROUND: Language discrepancies may create barriers to healthcare, compromise the quality of care and worsen health outcomes. This study explored what European countries currently do to ensure that foreign patients receive sufficient information about their medications if they do not understand the country's national language. METHODS: A questionnaire was distributed to the delegates of two Council of Europe committees. The recipients were asked to provide insights on how their country facilitates access to the necessary product information when patients do not understand the national language. RESULTS: Seventeen out of 39 delegates completed the questionnaire. The majority of the respondents indicated that all healthcare professionals experience difficulties in providing guidance and advice to foreign patients. The results also showed that different methods are used nationally to present the necessary information to foreigners. Finally, the observations from this survey suggested that electronic leaflets in the patient's primary language could be a valuable option to improve access to medication-related information. CONCLUSIONS: Healthcare professionals seem to encounter challenges in providing foreign patients with information associated with medication use. Electronic leaflets can be one of the tools for improving communication between these patients and healthcare professionals to ensure that medicines are used safely and effectively.",
-              "title_ko": ""
-            }
-          ]
-        },
-        {
-          "journal": "Lymphology",
-          "impact_factor": 1.5,
-          "index_type": "미상",
-          "quartile": "미상",
-          "paper_count": 1,
-          "top_paper": {
-            "pmid": "39874052",
-            "title": "Investigation of the Effect of Lymphedema Self-Care Patient School on Functionality, Quality of Life, Lymphedema Volume, and Body Value in Patients with Lower Extremity Lymphedema: A Quasi-Experimental Study.",
-            "journal": "Lymphology",
-            "impact_factor": 1.5,
-            "index_type": "미상",
-            "quartile": "미상",
-            "pubdate": "2024-01-01",
-            "authors": [
-              "Eyigor S",
-              "Deveci Kocbilek Z",
-              "Ozgur Inbat M"
-            ],
-            "citation_count": 1,
-            "rcr": 0.47688346556866645,
-            "volume": "57",
-            "issue": "3",
-            "url": "https://pubmed.ncbi.nlm.nih.gov/39874052/",
-            "altmetric_score": 0,
-            "altmetric_news": 0,
-            "altmetric_social": 0,
-            "is_current_issue": true,
-            "hot_score": 16.6,
-            "field": "preventive",
-            "field_label": "예방의학",
-            "abstract": "This study examined the effect of lymphedema self-care patient school education on patient functionality, quality of life, body value, and lymphedema volume in patients with lower extremity lymphedema. The study utilized a single-group quasi-experimental design. The study sample included 21 patients with primary and secondary lower extremity lymphedema. A multidisciplinary team created a face-to-face lymphedema self-care patient education program that lasted three weeks with four hours each week to enhance lymphedema self-care management. Data collected from participants prior to the program and then at third and sixth months via Lower Extremity Functional Scale (LEFS), Lymphedema Functionality, Disability and Quality of Life Scale in Lower Extremity Lymphedema (LYMPH-ICF-LL), Body Value Scale, and extremity volumes. The average age of the patients was 54.85±11.99 years and two-thirds had secondary lymphedema. A statistically significant difference was found in the mean scores of LEFS (p<0.001), LYMPH-ICF-LL total (p= 0.006) in the 3rd and 6th months after the completion of the program, and in the lymphedema volume change (p= 0.031) in the 6th month. It was found that the lymphedema self-care patient school improved functionality and quality of life in patients with lower extremity lymphedema and decreased lymphedema volume. This lymphedema self-care patient education pro-gram is a safe and effective educational method for self-care management in individuals with lower extremity lymphedema.",
-            "title_ko": ""
-          },
-          "papers": [
-            {
-              "pmid": "39874052",
-              "title": "Investigation of the Effect of Lymphedema Self-Care Patient School on Functionality, Quality of Life, Lymphedema Volume, and Body Value in Patients with Lower Extremity Lymphedema: A Quasi-Experimental Study.",
-              "journal": "Lymphology",
-              "impact_factor": 1.5,
-              "index_type": "미상",
-              "quartile": "미상",
-              "pubdate": "2024-01-01",
-              "authors": [
-                "Eyigor S",
-                "Deveci Kocbilek Z",
-                "Ozgur Inbat M"
-              ],
-              "citation_count": 1,
-              "rcr": 0.47688346556866645,
-              "volume": "57",
-              "issue": "3",
-              "url": "https://pubmed.ncbi.nlm.nih.gov/39874052/",
-              "altmetric_score": 0,
-              "altmetric_news": 0,
-              "altmetric_social": 0,
-              "is_current_issue": true,
-              "hot_score": 16.6,
-              "field": "preventive",
-              "field_label": "예방의학",
-              "abstract": "This study examined the effect of lymphedema self-care patient school education on patient functionality, quality of life, body value, and lymphedema volume in patients with lower extremity lymphedema. The study utilized a single-group quasi-experimental design. The study sample included 21 patients with primary and secondary lower extremity lymphedema. A multidisciplinary team created a face-to-face lymphedema self-care patient education program that lasted three weeks with four hours each week to enhance lymphedema self-care management. Data collected from participants prior to the program and then at third and sixth months via Lower Extremity Functional Scale (LEFS), Lymphedema Functionality, Disability and Quality of Life Scale in Lower Extremity Lymphedema (LYMPH-ICF-LL), Body Value Scale, and extremity volumes. The average age of the patients was 54.85±11.99 years and two-thirds had secondary lymphedema. A statistically significant difference was found in the mean scores of LEFS (p<0.001), LYMPH-ICF-LL total (p= 0.006) in the 3rd and 6th months after the completion of the program, and in the lymphedema volume change (p= 0.031) in the 6th month. It was found that the lymphedema self-care patient school improved functionality and quality of life in patients with lower extremity lymphedema and decreased lymphedema volume. This lymphedema self-care patient education pro-gram is a safe and effective educational method for self-care management in individuals with lower extremity lymphedema.",
-              "title_ko": ""
-            }
-          ]
         }
       ],
       "hot_topics": [
@@ -4578,10 +4550,9 @@
         {
           "phrase": "genetic testing",
           "score": 49.6,
-          "paper_count": 5,
+          "paper_count": 4,
           "pmids": [
             "40225932",
-            "43065966",
             "40262446",
             "41844433",
             "40262448"
@@ -4672,27 +4643,19 @@
         ],
         "series": [
           {
+            "phrase": "physical activity",
+            "scores": [
+              33.2,
+              20.0,
+              40.0
+            ]
+          },
+          {
             "phrase": "cancer screening",
             "scores": [
               55.3,
               10.0,
-              56.6
-            ]
-          },
-          {
-            "phrase": "genetic testing",
-            "scores": [
-              49.6,
-              10.0,
-              30.0
-            ]
-          },
-          {
-            "phrase": "knowledge attitudes",
-            "scores": [
-              27.1,
-              20.5,
-              33.2
+              16.6
             ]
           },
           {
@@ -4704,19 +4667,27 @@
             ]
           },
           {
-            "phrase": "physical activity",
+            "phrase": "knowledge attitudes",
             "scores": [
-              33.2,
-              20.0,
-              20.0
+              27.1,
+              20.5,
+              23.2
             ]
           },
           {
-            "phrase": "human papillomavirus",
+            "phrase": "genetic testing",
+            "scores": [
+              49.6,
+              10.0,
+              0.0
+            ]
+          },
+          {
+            "phrase": "province china",
             "scores": [
               0.0,
-              41.9,
-              20.0
+              31.7,
+              23.2
             ]
           }
         ]
@@ -4725,73 +4696,8 @@
     {
       "key": "emergency",
       "label": "응급의학",
-      "paper_count": 457,
+      "paper_count": 456,
       "journals": [
-        {
-          "journal": "Resuscitation",
-          "impact_factor": 5.4,
-          "index_type": "SCIE",
-          "quartile": "Q1",
-          "paper_count": 1,
-          "top_paper": {
-            "pmid": "40071352",
-            "title": "Trends in Cardiac Arrest Outcomes & Management in Children with Cardiac Illness Category Compared to Non-Cardiac Illness Category: An Analysis from the AHA Get With The Guidelines®-Resuscitation Registry.",
-            "journal": "Resuscitation",
-            "impact_factor": 5.4,
-            "index_type": "SCIE",
-            "quartile": "Q1",
-            "pubdate": "2024-11-13",
-            "authors": [
-              "Gardner MM",
-              "Morgan RW",
-              "Reeder R"
-            ],
-            "citation_count": 8,
-            "rcr": 1.593578879208886,
-            "volume": "205",
-            "issue": "",
-            "url": "https://pubmed.ncbi.nlm.nih.gov/40071352/",
-            "altmetric_score": 0,
-            "altmetric_news": 0,
-            "altmetric_social": 0,
-            "is_current_issue": false,
-            "hot_score": 38.9,
-            "field": "emergency",
-            "field_label": "응급의학",
-            "abstract": "INTRODUCTION: Contemporary rates of survival after pediatric in-hospital CPR events and trends in survival over the last 20 years have not been compared based on illness category. We hypothesized that survival to hospital discharge for surgical-cardiac category is higher than the non-cardiac category, and rates of survival after in-hospital CPR increased over time in all categories. METHODS: The AHA Get With The Guidelines®-Resuscitation registry was queried for index CPR events in children < 18 years of age from 2000 to 2021. Categories were surgical-cardiac (in-hospital CPR event following cardiac surgery); medical-cardiac (CPR event in non-surgical cardiac disease); and non-cardiac (CPR event in patients without cardiac disease). The primary outcome was survival to hospital discharge. We compared eras 2000-2004, 2005-2009, 2010-2014, and 2015-2021 with mixed logistic regression models, including event year as a continuous predictor and site as a random effect. RESULTS: Of 16,241 index events, in-hospital CPR event rates by illness category were: 19 % surgical-cardiac, 18 % medical-cardiac, and 63 % non-cardiac. Surgical-cardiac category had the highest rate of survival to hospital discharge compared to medical-cardiac and non-cardiac categories (56 % vs. 44 % vs. 46 %; p < 0.001). After controlling for age, location of event, and hospital size, the odds of survival were highest for surgical-cardiac category (aOR 1.28, 95 % CI 1.17-1.41) and lower for medical-cardiac category (aOR 0.90, 0.82-0.98), compared to the non-cardiac category. Odds of survival increased for all illness categories from the 2000-2004 era to the 2015-2021 era. Rates of improvement differed among illness categories with medical-cardiac having the lowest increased odds per era. Surgical-cardiac patients had the highest rates of extracorporeal resuscitation (ECPR) (20 % across the cohort), though the greatest increase in ECPR utilization was in the non-cardiac population (52 % increased odds per era). CONCLUSIONS: Over the last 20 years, both survival to hospital discharge and ECPR use has increased in all in-hospital CPR event illness categories. Children with surgical-cardiac CPR event have higher odds of survival to hospital discharge compared to non-cardiac CPR event categories, whereas odds of survival were lowest with medical-cardiac CPR events.",
-            "title_ko": ""
-          },
-          "papers": [
-            {
-              "pmid": "40071352",
-              "title": "Trends in Cardiac Arrest Outcomes & Management in Children with Cardiac Illness Category Compared to Non-Cardiac Illness Category: An Analysis from the AHA Get With The Guidelines®-Resuscitation Registry.",
-              "journal": "Resuscitation",
-              "impact_factor": 5.4,
-              "index_type": "SCIE",
-              "quartile": "Q1",
-              "pubdate": "2024-11-13",
-              "authors": [
-                "Gardner MM",
-                "Morgan RW",
-                "Reeder R"
-              ],
-              "citation_count": 8,
-              "rcr": 1.593578879208886,
-              "volume": "205",
-              "issue": "",
-              "url": "https://pubmed.ncbi.nlm.nih.gov/40071352/",
-              "altmetric_score": 0,
-              "altmetric_news": 0,
-              "altmetric_social": 0,
-              "is_current_issue": false,
-              "hot_score": 38.9,
-              "field": "emergency",
-              "field_label": "응급의학",
-              "abstract": "INTRODUCTION: Contemporary rates of survival after pediatric in-hospital CPR events and trends in survival over the last 20 years have not been compared based on illness category. We hypothesized that survival to hospital discharge for surgical-cardiac category is higher than the non-cardiac category, and rates of survival after in-hospital CPR increased over time in all categories. METHODS: The AHA Get With The Guidelines®-Resuscitation registry was queried for index CPR events in children < 18 years of age from 2000 to 2021. Categories were surgical-cardiac (in-hospital CPR event following cardiac surgery); medical-cardiac (CPR event in non-surgical cardiac disease); and non-cardiac (CPR event in patients without cardiac disease). The primary outcome was survival to hospital discharge. We compared eras 2000-2004, 2005-2009, 2010-2014, and 2015-2021 with mixed logistic regression models, including event year as a continuous predictor and site as a random effect. RESULTS: Of 16,241 index events, in-hospital CPR event rates by illness category were: 19 % surgical-cardiac, 18 % medical-cardiac, and 63 % non-cardiac. Surgical-cardiac category had the highest rate of survival to hospital discharge compared to medical-cardiac and non-cardiac categories (56 % vs. 44 % vs. 46 %; p < 0.001). After controlling for age, location of event, and hospital size, the odds of survival were highest for surgical-cardiac category (aOR 1.28, 95 % CI 1.17-1.41) and lower for medical-cardiac category (aOR 0.90, 0.82-0.98), compared to the non-cardiac category. Odds of survival increased for all illness categories from the 2000-2004 era to the 2015-2021 era. Rates of improvement differed among illness categories with medical-cardiac having the lowest increased odds per era. Surgical-cardiac patients had the highest rates of extracorporeal resuscitation (ECPR) (20 % across the cohort), though the greatest increase in ECPR utilization was in the non-cardiac population (52 % increased odds per era). CONCLUSIONS: Over the last 20 years, both survival to hospital discharge and ECPR use has increased in all in-hospital CPR event illness categories. Children with surgical-cardiac CPR event have higher odds of survival to hospital discharge compared to non-cardiac CPR event categories, whereas odds of survival were lowest with medical-cardiac CPR events.",
-              "title_ko": ""
-            }
-          ]
-        },
         {
           "journal": "Medical care",
           "impact_factor": 1.5,
@@ -5379,6 +5285,71 @@
           ]
         },
         {
+          "journal": "Resuscitation",
+          "impact_factor": 5.4,
+          "index_type": "SCIE",
+          "quartile": "Q1",
+          "paper_count": 1,
+          "top_paper": {
+            "pmid": "40071352",
+            "title": "Trends in Cardiac Arrest Outcomes & Management in Children with Cardiac Illness Category Compared to Non-Cardiac Illness Category: An Analysis from the AHA Get With The Guidelines®-Resuscitation Registry.",
+            "journal": "Resuscitation",
+            "impact_factor": 5.4,
+            "index_type": "SCIE",
+            "quartile": "Q1",
+            "pubdate": "2024-11-13",
+            "authors": [
+              "Gardner MM",
+              "Morgan RW",
+              "Reeder R"
+            ],
+            "citation_count": 8,
+            "rcr": 1.593578879208886,
+            "volume": "205",
+            "issue": "",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/40071352/",
+            "altmetric_score": 0,
+            "altmetric_news": 0,
+            "altmetric_social": 0,
+            "is_current_issue": false,
+            "hot_score": 25.6,
+            "field": "emergency",
+            "field_label": "응급의학",
+            "abstract": "INTRODUCTION: Contemporary rates of survival after pediatric in-hospital CPR events and trends in survival over the last 20 years have not been compared based on illness category. We hypothesized that survival to hospital discharge for surgical-cardiac category is higher than the non-cardiac category, and rates of survival after in-hospital CPR increased over time in all categories. METHODS: The AHA Get With The Guidelines®-Resuscitation registry was queried for index CPR events in children < 18 years of age from 2000 to 2021. Categories were surgical-cardiac (in-hospital CPR event following cardiac surgery); medical-cardiac (CPR event in non-surgical cardiac disease); and non-cardiac (CPR event in patients without cardiac disease). The primary outcome was survival to hospital discharge. We compared eras 2000-2004, 2005-2009, 2010-2014, and 2015-2021 with mixed logistic regression models, including event year as a continuous predictor and site as a random effect. RESULTS: Of 16,241 index events, in-hospital CPR event rates by illness category were: 19 % surgical-cardiac, 18 % medical-cardiac, and 63 % non-cardiac. Surgical-cardiac category had the highest rate of survival to hospital discharge compared to medical-cardiac and non-cardiac categories (56 % vs. 44 % vs. 46 %; p < 0.001). After controlling for age, location of event, and hospital size, the odds of survival were highest for surgical-cardiac category (aOR 1.28, 95 % CI 1.17-1.41) and lower for medical-cardiac category (aOR 0.90, 0.82-0.98), compared to the non-cardiac category. Odds of survival increased for all illness categories from the 2000-2004 era to the 2015-2021 era. Rates of improvement differed among illness categories with medical-cardiac having the lowest increased odds per era. Surgical-cardiac patients had the highest rates of extracorporeal resuscitation (ECPR) (20 % across the cohort), though the greatest increase in ECPR utilization was in the non-cardiac population (52 % increased odds per era). CONCLUSIONS: Over the last 20 years, both survival to hospital discharge and ECPR use has increased in all in-hospital CPR event illness categories. Children with surgical-cardiac CPR event have higher odds of survival to hospital discharge compared to non-cardiac CPR event categories, whereas odds of survival were lowest with medical-cardiac CPR events.",
+            "title_ko": ""
+          },
+          "papers": [
+            {
+              "pmid": "40071352",
+              "title": "Trends in Cardiac Arrest Outcomes & Management in Children with Cardiac Illness Category Compared to Non-Cardiac Illness Category: An Analysis from the AHA Get With The Guidelines®-Resuscitation Registry.",
+              "journal": "Resuscitation",
+              "impact_factor": 5.4,
+              "index_type": "SCIE",
+              "quartile": "Q1",
+              "pubdate": "2024-11-13",
+              "authors": [
+                "Gardner MM",
+                "Morgan RW",
+                "Reeder R"
+              ],
+              "citation_count": 8,
+              "rcr": 1.593578879208886,
+              "volume": "205",
+              "issue": "",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/40071352/",
+              "altmetric_score": 0,
+              "altmetric_news": 0,
+              "altmetric_social": 0,
+              "is_current_issue": false,
+              "hot_score": 25.6,
+              "field": "emergency",
+              "field_label": "응급의학",
+              "abstract": "INTRODUCTION: Contemporary rates of survival after pediatric in-hospital CPR events and trends in survival over the last 20 years have not been compared based on illness category. We hypothesized that survival to hospital discharge for surgical-cardiac category is higher than the non-cardiac category, and rates of survival after in-hospital CPR increased over time in all categories. METHODS: The AHA Get With The Guidelines®-Resuscitation registry was queried for index CPR events in children < 18 years of age from 2000 to 2021. Categories were surgical-cardiac (in-hospital CPR event following cardiac surgery); medical-cardiac (CPR event in non-surgical cardiac disease); and non-cardiac (CPR event in patients without cardiac disease). The primary outcome was survival to hospital discharge. We compared eras 2000-2004, 2005-2009, 2010-2014, and 2015-2021 with mixed logistic regression models, including event year as a continuous predictor and site as a random effect. RESULTS: Of 16,241 index events, in-hospital CPR event rates by illness category were: 19 % surgical-cardiac, 18 % medical-cardiac, and 63 % non-cardiac. Surgical-cardiac category had the highest rate of survival to hospital discharge compared to medical-cardiac and non-cardiac categories (56 % vs. 44 % vs. 46 %; p < 0.001). After controlling for age, location of event, and hospital size, the odds of survival were highest for surgical-cardiac category (aOR 1.28, 95 % CI 1.17-1.41) and lower for medical-cardiac category (aOR 0.90, 0.82-0.98), compared to the non-cardiac category. Odds of survival increased for all illness categories from the 2000-2004 era to the 2015-2021 era. Rates of improvement differed among illness categories with medical-cardiac having the lowest increased odds per era. Surgical-cardiac patients had the highest rates of extracorporeal resuscitation (ECPR) (20 % across the cohort), though the greatest increase in ECPR utilization was in the non-cardiac population (52 % increased odds per era). CONCLUSIONS: Over the last 20 years, both survival to hospital discharge and ECPR use has increased in all in-hospital CPR event illness categories. Children with surgical-cardiac CPR event have higher odds of survival to hospital discharge compared to non-cardiac CPR event categories, whereas odds of survival were lowest with medical-cardiac CPR events.",
+              "title_ko": ""
+            }
+          ]
+        },
+        {
           "journal": "Critical care medicine",
           "impact_factor": 1.5,
           "index_type": "미상",
@@ -5690,7 +5661,7 @@
           "impact_factor": 1.5,
           "index_type": "미상",
           "quartile": "미상",
-          "paper_count": 8,
+          "paper_count": 7,
           "top_paper": {
             "pmid": "39699333",
             "title": "Educational intervention in first aid for early childhood education professional: a quasi-experimental study.",
@@ -5886,34 +5857,6 @@
               "field": "emergency",
               "field_label": "응급의학",
               "abstract": "OBJECTIVE: To determine the incidence and association of acute kidney injury, clinical severity, and nursing workload with prognostic outcomes in older patients admitted to an Intensive Care Unit. METHOD: A retrospective cohort study conducted between January and December 2023 in an Intensive Care Unit. Data were collected using a structured questionnaire applied to medical records. Two-sided p-values <0.05 were considered statistically significant. RESULTS: Among the 81 older patients analyzed, 32% developed acute kidney injury. Of these, 22.2% had moderate to severe impairment of renal function. The use of norepinephrine (p=0.019) and the need for mechanical ventilation (p<0.001) were significantly associated with the occurrence of acute kidney injury. In addition, nursing workload was significantly higher in the group with renal impairment (p=0.006). CONCLUSION: A relevant incidence of acute kidney injury of moderate to high severity was observed among older patients admitted to the Intensive Care Unit. Patients with acute kidney injury had a higher nursing workload, as evidenced by higher Nursing Activities Score values. In addition, acute kidney injury was associated with unfavorable prognostic outcomes, including prolonged length of stay and a greater need for advanced support.",
-              "title_ko": ""
-            },
-            {
-              "pmid": "42912023",
-              "title": "Video-mediated teaching for the development of competences in cardiopulmonary resuscitation by nursing undergraduates: a systematic review.",
-              "journal": "Revista gaucha de enfermagem",
-              "impact_factor": 1.5,
-              "index_type": "미상",
-              "quartile": "미상",
-              "pubdate": "2026-10-16",
-              "authors": [
-                "Oliveira JLG",
-                "Silva MD",
-                "Batista DFG"
-              ],
-              "citation_count": 0,
-              "rcr": null,
-              "volume": "47",
-              "issue": "",
-              "url": "https://pubmed.ncbi.nlm.nih.gov/42912023/",
-              "altmetric_score": 0,
-              "altmetric_news": 0,
-              "altmetric_social": 0,
-              "is_current_issue": false,
-              "hot_score": 0.0,
-              "field": "emergency",
-              "field_label": "응급의학",
-              "abstract": "OBJECTIVE: To identify the effectiveness of videos as tools for developing clinical competence in cardiopulmonary resuscitation, comparing them with different teaching and learning strategies used in undergraduate nursing education. METHOD: Systematic review conducted in the PubMed®/Medline®, LILACS, Scopus, CINAHL, and Web of Science databases. Study selection and duplicate removal were performed using Rayyan®, with methodological quality assessment conducted using the JBI and the Medical Education Research Study Quality Instrument. Extracted data were analyzed using descriptive and comparative synthesis across the included studies. RESULTS: A total of 378 studies were identified, of which five composed the final sample. Most studies had good methodological quality. Videos were mainly compared with traditional teaching and clinical simulations. Effectiveness was measured using tests of knowledge, practical assessments using mannequins, and structured checklists. The results indicated comparable performance between methods, with statistically significant differences occasionally found in specific skills and participants' satisfaction levels. CONCLUSION: Video-mediated teaching proved effective for the development of clinical competence in cardiopulmonary resuscitation, particularly in specific skills, with greater potential when integrated with other strategies. More methodologically robust research is needed, especially regarding attitudinal competencies.",
               "title_ko": ""
             },
             {
@@ -7094,6 +7037,71 @@
               "field": "emergency",
               "field_label": "응급의학",
               "abstract": "BACKGROUND: The association between air pollution and an increased risk of cardiovascular diseases, including stroke, is well-established. However, it remains unclear how reductions in pollutant levels-resulting from clean air policies and the COVID-19 lockdown-affect this relationship. METHODS: A time-series study was conducted using data from Shanghai, China, spanning from 2013 to 2022, divided into two periods (2013-2019 and 2020-2022). Daily air pollution data were obtained from China's air quality platform, while stroke emergency department (ED) visits were sourced from Renhe Hospital. We employed quasi-Poisson regression to analyze the relationship between daily pollutant levels and stroke ED visits, with stratified analyses by sex, age, season, and period. The study identified significant reductions in six pollutants (PM2.5, PM10-2.5, PM10, SO2, NO2, CO) during the 2020-2022 period compared to 2013-2019. RESULTS: Significant reductions in six air pollutants (NO2, PM2.5, PM10-2.5, PM10, SO2, CO) were observed during 2020-2022 compared to 2013-2019. Higher daily NO2 levels were associated with an increased risk of stroke and its subtypes throughout the study, with a stronger correlation observed in the 2020-2022 period (P < 0.001). Subgroup analyses indicated that females and individuals aged 65-74 experienced the highest risks. The elevated stroke risk was particularly pronounced in the summer during 2020-2022. A two-factor model demonstrated that combined exposure to NO2 and other pollutants increased stroke risk. CONCLUSIONS: This study heightened that reduced NO2 levels generally mitigate the adverse effects of short-term exposure to air pollutants on stroke risk, although the benefits vary among subgroups. The persistent stroke risk despite lower pollutant levels underscores the complex factors influencing stroke risk, highlighting the need for comprehensive intervention strategies.",
+              "title_ko": ""
+            }
+          ]
+        },
+        {
+          "journal": "BMJ (Clinical research ed.)",
+          "impact_factor": 93.6,
+          "index_type": "SCIE",
+          "quartile": "Q1",
+          "paper_count": 1,
+          "top_paper": {
+            "pmid": "43126568",
+            "title": "Emergency department visits due to cannabis and risk of subsequent visits for falls: population based cohort study.",
+            "journal": "BMJ (Clinical research ed.)",
+            "impact_factor": 93.6,
+            "index_type": "SCIE",
+            "quartile": "Q1",
+            "pubdate": "2026-12-02",
+            "authors": [
+              "Myran DT",
+              "Pugliese M",
+              "MacDonald-Spracklin R"
+            ],
+            "citation_count": 0,
+            "rcr": null,
+            "volume": "395",
+            "issue": "",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43126568/",
+            "altmetric_score": 0,
+            "altmetric_news": 0,
+            "altmetric_social": 0,
+            "is_current_issue": false,
+            "hot_score": 18.0,
+            "field": "emergency",
+            "field_label": "응급의학",
+            "abstract": "OBJECTIVE: To examine whether cannabis related visits to an emergency department are associated with an increased risk of subsequent visits for falls among older adults. DESIGN: Population based retrospective cohort study. SETTING: Linked health administrative data from a universal healthcare system in Ontario, Canada, 2008-22. PARTICIPANTS: All adults aged 50-105 years eligible for Ontario's universal health insurance during the study period. People with an emergency department visit due to cannabis were compared with those with emergency department visits for all causes. MAIN OUTCOME MEASURES: The primary outcome was a fall requiring emergency department care. Sub-distribution hazard models with overlap propensity score weighting were used to adjust for sociodemographic factors, 13 chronic health conditions, and previous prescriptions for opioids or sedatives/hypnotics. Sensitivity analyses in adults aged ≥65 years, who have universal drug coverage, adjusted for additional use of drugs associated with an increased risk of falls (fall risk increasing drugs). RESULTS: Analyses included 3 197 822 (mean age 65.1 years) adults, 8371 with an emergency department visit due to cannabis and 3 189 451 with an emergency department visit for another cause. Within three years, 13.0% (n=780) of those with a cannabis related visit had a fall compared with 7.6% (n=203 076) of those with a visit for another cause. In the overlap weighted population, which had a higher prevalence of comorbid mental health conditions and other substance use than the preweighted population, those with a cannabis related visit had a higher risk of a subsequent emergency department visit for a fall within three years than those with a visit for other reasons (sub-distribution hazard ratio 1.37, 95% confidence interval 1.25 to 1.52). Among adults aged ≥65, the association remained after adjustment for fall risk increasing drugs (1.37, 1.13 to 1.67). Falls among those with previous cannabis related emergency department visits frequently led to hospital admission (13.3%), emergency surgery (5.9%), and death within 30 days (1.4%). CONCLUSIONS: Among adults aged ≥50 years, compared with emergency department visits for all other reasons, an emergency department visit due to cannabis was associated with a higher hazard of a subsequent visit for a fall. This association was observed independent of age, comorbidities, and concurrent medications. Cannabis use resulting in emergency department care, and potentially heavy cannabis use, may represent an under-recognised and modifiable risk factor for falls, with implications for fall prevention, counselling, and emergency care.",
+            "title_ko": ""
+          },
+          "papers": [
+            {
+              "pmid": "43126568",
+              "title": "Emergency department visits due to cannabis and risk of subsequent visits for falls: population based cohort study.",
+              "journal": "BMJ (Clinical research ed.)",
+              "impact_factor": 93.6,
+              "index_type": "SCIE",
+              "quartile": "Q1",
+              "pubdate": "2026-12-02",
+              "authors": [
+                "Myran DT",
+                "Pugliese M",
+                "MacDonald-Spracklin R"
+              ],
+              "citation_count": 0,
+              "rcr": null,
+              "volume": "395",
+              "issue": "",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/43126568/",
+              "altmetric_score": 0,
+              "altmetric_news": 0,
+              "altmetric_social": 0,
+              "is_current_issue": false,
+              "hot_score": 18.0,
+              "field": "emergency",
+              "field_label": "응급의학",
+              "abstract": "OBJECTIVE: To examine whether cannabis related visits to an emergency department are associated with an increased risk of subsequent visits for falls among older adults. DESIGN: Population based retrospective cohort study. SETTING: Linked health administrative data from a universal healthcare system in Ontario, Canada, 2008-22. PARTICIPANTS: All adults aged 50-105 years eligible for Ontario's universal health insurance during the study period. People with an emergency department visit due to cannabis were compared with those with emergency department visits for all causes. MAIN OUTCOME MEASURES: The primary outcome was a fall requiring emergency department care. Sub-distribution hazard models with overlap propensity score weighting were used to adjust for sociodemographic factors, 13 chronic health conditions, and previous prescriptions for opioids or sedatives/hypnotics. Sensitivity analyses in adults aged ≥65 years, who have universal drug coverage, adjusted for additional use of drugs associated with an increased risk of falls (fall risk increasing drugs). RESULTS: Analyses included 3 197 822 (mean age 65.1 years) adults, 8371 with an emergency department visit due to cannabis and 3 189 451 with an emergency department visit for another cause. Within three years, 13.0% (n=780) of those with a cannabis related visit had a fall compared with 7.6% (n=203 076) of those with a visit for another cause. In the overlap weighted population, which had a higher prevalence of comorbid mental health conditions and other substance use than the preweighted population, those with a cannabis related visit had a higher risk of a subsequent emergency department visit for a fall within three years than those with a visit for other reasons (sub-distribution hazard ratio 1.37, 95% confidence interval 1.25 to 1.52). Among adults aged ≥65, the association remained after adjustment for fall risk increasing drugs (1.37, 1.13 to 1.67). Falls among those with previous cannabis related emergency department visits frequently led to hospital admission (13.3%), emergency surgery (5.9%), and death within 30 days (1.4%). CONCLUSIONS: Among adults aged ≥50 years, compared with emergency department visits for all other reasons, an emergency department visit due to cannabis was associated with a higher hazard of a subsequent visit for a fall. This association was observed independent of age, comorbidities, and concurrent medications. Cannabis use resulting in emergency department care, and potentially heavy cannabis use, may represent an under-recognised and modifiable risk factor for falls, with implications for fall prevention, counselling, and emergency care.",
               "title_ko": ""
             }
           ]
@@ -9507,96 +9515,20 @@
               "title_ko": ""
             }
           ]
-        },
-        {
-          "journal": "International journal of chronic obstructive pulmonary disease",
-          "impact_factor": 1.5,
-          "index_type": "미상",
-          "quartile": "미상",
-          "paper_count": 1,
-          "top_paper": {
-            "pmid": "41399649",
-            "title": "Validation Study of Rome Criteria for Assessing COPD Exacerbation Severity and Predicting Clinical Outcomes: Turkish Thoracic Society COPD Assembly.",
-            "journal": "International journal of chronic obstructive pulmonary disease",
-            "impact_factor": 1.5,
-            "index_type": "미상",
-            "quartile": "미상",
-            "pubdate": "2025-12-10",
-            "authors": [
-              "Baha A",
-              "Baysan C",
-              "Nayci SA"
-            ],
-            "citation_count": 4,
-            "rcr": 1.2206548048073924,
-            "volume": "20",
-            "issue": "",
-            "url": "https://pubmed.ncbi.nlm.nih.gov/41399649/",
-            "altmetric_score": 0,
-            "altmetric_news": 0,
-            "altmetric_social": 0,
-            "is_current_issue": false,
-            "hot_score": 15.3,
-            "field": "emergency",
-            "field_label": "응급의학",
-            "abstract": "OBJECTIVE: The Rome classification was introduced to assess the severity of acute exacerbation (AE) of chronic obstructive pulmonary disease (COPD) based on easily measurable variables. However, its validation for global use has not yet reached a sufficient level. This study aims to evaluate the validity of the Rome criteria in determining the severity and prognosis of COPD AE in Turkey. METHODS: This multicenter study, conducted for the first time in Turkey and for the fourth time worldwide, included 750 patients diagnosed with AE-COPD who presented to emergency departments and outpatient clinics. According to the Rome criteria, patients were classified into three groups: mild, moderate, and severe AE-COPD. RESULTS: The study included 99 (13.2%) patients in the mild, 479 (63.9%) in the moderate, and 172 (22.9%) in the severe group. Emergency visits, hospitalizations, and ICU admissions in the past year were more frequent in the moderate and severe groups (p < 0.001 for all comparisons). Regarding outcomes of emergency or outpatient visits, most mild exacerbation cases were discharged (p < 0.001), while most moderate and severe exacerbations required hospitalization (p < 0.001). Compared to the moderate group, the severe exacerbation group had a higher risk of ICU admission (p < 0.001), NIV (p < 0.001), IMV (p < 0.001), in-hospital mortality (p < 0.001), and 30-day mortality (p = 0.015). No significant differences were found in 90-day mortality or 30 and 90-day readmission rates (p = 0.258, p = 0.712, p = 0.681, respectively). Survival analysis revealed no significant difference between the moderate and severe groups (p = 0.764). CONCLUSION: The findings suggest that the Rome criteria can be successfully used to assess exacerbation severity in AE-COPD patients presenting to secondary and tertiary care hospitals in Turkey.",
-            "title_ko": ""
-          },
-          "papers": [
-            {
-              "pmid": "41399649",
-              "title": "Validation Study of Rome Criteria for Assessing COPD Exacerbation Severity and Predicting Clinical Outcomes: Turkish Thoracic Society COPD Assembly.",
-              "journal": "International journal of chronic obstructive pulmonary disease",
-              "impact_factor": 1.5,
-              "index_type": "미상",
-              "quartile": "미상",
-              "pubdate": "2025-12-10",
-              "authors": [
-                "Baha A",
-                "Baysan C",
-                "Nayci SA"
-              ],
-              "citation_count": 4,
-              "rcr": 1.2206548048073924,
-              "volume": "20",
-              "issue": "",
-              "url": "https://pubmed.ncbi.nlm.nih.gov/41399649/",
-              "altmetric_score": 0,
-              "altmetric_news": 0,
-              "altmetric_social": 0,
-              "is_current_issue": false,
-              "hot_score": 15.3,
-              "field": "emergency",
-              "field_label": "응급의학",
-              "abstract": "OBJECTIVE: The Rome classification was introduced to assess the severity of acute exacerbation (AE) of chronic obstructive pulmonary disease (COPD) based on easily measurable variables. However, its validation for global use has not yet reached a sufficient level. This study aims to evaluate the validity of the Rome criteria in determining the severity and prognosis of COPD AE in Turkey. METHODS: This multicenter study, conducted for the first time in Turkey and for the fourth time worldwide, included 750 patients diagnosed with AE-COPD who presented to emergency departments and outpatient clinics. According to the Rome criteria, patients were classified into three groups: mild, moderate, and severe AE-COPD. RESULTS: The study included 99 (13.2%) patients in the mild, 479 (63.9%) in the moderate, and 172 (22.9%) in the severe group. Emergency visits, hospitalizations, and ICU admissions in the past year were more frequent in the moderate and severe groups (p < 0.001 for all comparisons). Regarding outcomes of emergency or outpatient visits, most mild exacerbation cases were discharged (p < 0.001), while most moderate and severe exacerbations required hospitalization (p < 0.001). Compared to the moderate group, the severe exacerbation group had a higher risk of ICU admission (p < 0.001), NIV (p < 0.001), IMV (p < 0.001), in-hospital mortality (p < 0.001), and 30-day mortality (p = 0.015). No significant differences were found in 90-day mortality or 30 and 90-day readmission rates (p = 0.258, p = 0.712, p = 0.681, respectively). Survival analysis revealed no significant difference between the moderate and severe groups (p = 0.764). CONCLUSION: The findings suggest that the Rome criteria can be successfully used to assess exacerbation severity in AE-COPD patients presenting to secondary and tertiary care hospitals in Turkey.",
-              "title_ko": ""
-            }
-          ]
         }
       ],
       "hot_topics": [
         {
           "phrase": "cardiopulmonary resuscitation",
           "score": 97.2,
-          "paper_count": 7,
+          "paper_count": 6,
           "pmids": [
             "39689069",
             "41631940",
             "39699331",
-            "42912023",
             "41487620",
             "40224792",
             "42958792"
-          ]
-        },
-        {
-          "phrase": "cardiac arrest",
-          "score": 82.6,
-          "paper_count": 3,
-          "pmids": [
-            "40071352",
-            "41631940",
-            "39699331"
           ]
         },
         {
@@ -9608,6 +9540,16 @@
             "39661844",
             "41905394",
             "40105170"
+          ]
+        },
+        {
+          "phrase": "cardiac arrest",
+          "score": 69.3,
+          "paper_count": 3,
+          "pmids": [
+            "40071352",
+            "41631940",
+            "39699331"
           ]
         },
         {
@@ -9708,15 +9650,6 @@
               0.0,
               77.3,
               50.3,
-              60.0
-            ]
-          },
-          {
-            "phrase": "cardiac arrest",
-            "scores": [
-              0.0,
-              76.0,
-              33.2,
               40.0
             ]
           },
@@ -9730,12 +9663,21 @@
             ]
           },
           {
+            "phrase": "cardiac arrest",
+            "scores": [
+              0.0,
+              62.7,
+              33.2,
+              20.0
+            ]
+          },
+          {
             "phrase": "critically ill",
             "scores": [
               0.0,
               50.1,
               16.6,
-              30.0
+              40.0
             ]
           },
           {
